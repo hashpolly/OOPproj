@@ -1,2 +1,13 @@
-# Project exclude paths
-/.
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.idea/
+*.iws
+*.iml
+*.ipr
+production/
+out/
+.DS_Store
+Thumbs.db
+*.log
+*.env
+.env
