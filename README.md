@@ -226,4 +226,4 @@ Custom exceptions and a global exception handler return consistent JSON error re
 
 ## Author
 
-OOP course project
+Maksimov Maksim
